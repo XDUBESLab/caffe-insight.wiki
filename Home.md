@@ -1,1 +1,1 @@
-Welcome to the caffe-insight wiki!
+这里是Caffe Insight的Wiki。
